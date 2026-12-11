@@ -1,5 +1,9 @@
 # 專案管理 (Project Management)
 
+## Skills
+
+* [Building Schedule & Manpower Estimator (建築工程工期與駐地人力成本估算)](專案規劃/建築工程工期與駐地人力成本估算/building-schedule-manpower-estimator/SKILL.md) - Estimate Taiwan public works building construction duration, project/PCM service duration, contract duration, seismic supervision duration, and resident manpower costs (man-months and fees) from building scale (floors, conventional/top-down method, RC/SRC structure, Taipei City adjustment) and resident staffing levels.
+
 ## Planned
 
 * [時程管理](時程管理/) - 專案時程規劃與控制（籌備中）
@@ -17,5 +21,4 @@
 * [爭議處理](爭議處理/) - 工程爭議與糾紛處理（籌備中）
 * [客戶關係](客戶關係/) - 業主關係維護與溝通（籌備中）
 * [證照管理](證照管理/) - 專業證照與技師簽證管理（籌備中）
-* [專案規劃](專案規劃/) - 專案整體規劃與定義（籌備中）
 * [品質管制](品質管制/) - 品質管制細則（籌備中）
